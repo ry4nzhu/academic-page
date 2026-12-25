@@ -39,7 +39,7 @@ links:
 - name: Website
   url: ./clap/index.html
 
-url_pdf:
+url_pdf: https://arxiv.org/pdf/2605.17284
 url_code: https://github.com/ry4nzhu/CLAP
 url_dataset:
 url_poster:
