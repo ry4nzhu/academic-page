@@ -40,7 +40,7 @@ links:
   url: ./clap/index.html
 
 url_pdf:
-url_code:
+url_code: https://github.com/ry4nzhu/CLAP
 url_dataset:
 url_poster:
 url_project:
